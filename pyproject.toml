@@ -1,0 +1,4 @@
+[project]
+name = "rexid"
+version = "0.1.0"
+description = "rexid - ct scts for TLS certificates, in Python"
